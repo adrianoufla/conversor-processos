@@ -10,6 +10,8 @@ Atualizado em 2026-12-02 (coleta diária automática).
 
 | Versão | Arquivo | Downloads |
 |---|---|---|
+| v1.4 | ConversorProcessos_v1.4.zip | 0 |
+| v1.4 | Conversor_de_Processos_Apresentacao.pdf | 0 |
 
 ## Visitas à página do repositório
 
