@@ -4,9 +4,9 @@ Coleta diária de estatísticas do repositório (executada pelo GitHub Actions).
 
 - Downloads: total acumulado de cada arquivo publicado nas Releases (sempre disponível).
 - Visitas, clones e origens: o GitHub só guarda os últimos 14 dias; este script
-  acumula o histórico. Exige o segredo TRAFFIC_TOKEN (veja .github/ESTATISTICAS.md na branch main).
+  acumula o histórico. Exige o segredo TRAFFIC_TOKEN (veja .github/ESTATISTICAS.md).
 
-Os dados ficam na branch "estatisticas", na pasta estatisticas/.
+Os dados ficam na pasta estatisticas/ da branch main.
 """
 import csv
 import datetime as dt
@@ -116,7 +116,7 @@ def escrever_resumo(downloads, visitas, origens):
         r.append(f"| {l['versao']} | {l['arquivo']} | {l['downloads_acumulados']} |")
     r += ["", "## Visitas à página do repositório", ""]
     if visitas is None:
-        r.append("Não coletadas: falta configurar o segredo TRAFFIC_TOKEN (veja .github/ESTATISTICAS.md na branch main).")
+        r.append("Não coletadas: falta configurar o segredo TRAFFIC_TOKEN (veja .github/ESTATISTICAS.md).")
     else:
         ult30 = [l for l in visitas if l["data"] > (dt.date.fromisoformat(HOJE) - dt.timedelta(days=30)).isoformat()]
         r += [f"- Visitas nos últimos 30 dias: {sum(int(l['visitas']) for l in ult30)}",

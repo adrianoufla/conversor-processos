@@ -1,6 +1,6 @@
 # Estatísticas de acesso
 
-Uma automação do próprio GitHub (aba **Actions** > *Estatísticas diárias*) roda todo dia às 06:17 e guarda o histórico na branch **`estatisticas`**, pasta `estatisticas/`:
+Uma automação do próprio GitHub (aba **Actions** > *Estatísticas diárias*) roda todo dia às 06:17 e guarda o histórico na pasta **`estatisticas/`**, que aparece na página inicial do repositório:
 
 | Arquivo | Conteúdo |
 |---|---|
@@ -9,7 +9,7 @@ Uma automação do próprio GitHub (aba **Actions** > *Estatísticas diárias*) 
 | `visitas.csv` | Visitas e visitantes únicos por dia (histórico completo) |
 | `origens.csv` | De onde vieram as visitas (sites, buscadores) |
 
-Para ver: na página do repositório, troque a branch de `main` para `estatisticas` e abra `estatisticas/RESUMO.md`. Os arquivos `.csv` abrem no Excel.
+Para ver: na página inicial do repositório, clique na pasta **estatisticas** e depois em **RESUMO.md**. Os arquivos `.csv` abrem no Excel.
 
 ## Downloads
 
@@ -31,4 +31,4 @@ Quando a chave vencer, gere outra e atualize o segredo.
 
 - O GitHub conta **downloads**, não pessoas: a mesma pessoa baixando duas vezes conta duas.
 - Não é possível saber **quem** baixou.
-- Como o repositório é público, a branch `estatisticas` também pode ser vista por outras pessoas.
+- Como o repositório é público, a pasta `estatisticas` também pode ser vista por outras pessoas.
