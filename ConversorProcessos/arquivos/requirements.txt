@@ -1,0 +1,7 @@
+docling==2.155.0
+pandas
+openpyxl
+xlrd
+odfpy
+tabulate
+pywin32; sys_platform == "win32"

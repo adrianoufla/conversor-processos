@@ -1,0 +1,5 @@
+# Mantém as quebras de linha do Windows nos arquivos do instalador
+*.bat binary
+*.ps1 binary
+ConversorProcessos/*.txt binary
+ConversorProcessos/arquivos/*.txt binary

@@ -1,0 +1,74 @@
+﻿﻿CONVERSOR DE PROCESSOS PARA MARKDOWN - versão 1.4
+Criado por Adriano Higino Freire - uso livre e gratuito
+=====================================================================
+
+O QUE FAZ
+Converte os arquivos de um processo (PDF, inclusive escaneado, Word, planilhas,
+HTML e imagens) em arquivos .md só com texto, prontos para subir num Projeto do
+Claude. O texto de toda imagem relevante é extraído por OCR em português:
+páginas escaneadas, imagens dentro de PDFs e de documentos do Word, e arquivos
+de imagem. A imagem em si nunca vai para o .md. Imagens pequenas (brasões,
+logotipos, ícones) são ignoradas, e imagens sem texto legível (fotos) não geram
+nada. Os arquivos que não precisam de conversão (.md, .txt e outros) são
+copiados para a mesma pasta. Arquivos .zip são descompactados automaticamente.
+
+INSTALAÇÃO OU ATUALIZAÇÃO
+1. Extraia o .zip (clique com o botão direito > "Extrair tudo").
+   Não rode o instalador de dentro do .zip.
+2. Dê dois cliques em INSTALAR.bat.
+   - Se já houver uma versão instalada, ela é atualizada (o programa é fechado,
+     se estiver aberto). Se não houver, tudo é instalado do zero.
+   - Se o Windows mostrar "O Windows protegeu o computador", clique em
+     "Mais informações" > "Executar assim mesmo".
+   - Na primeira instalação são baixados Python, Tesseract (OCR) e o modelo de
+     português de alta precisão (cerca de 1,5 GB, de 10 a 30 minutos).
+     A atualização é mais rápida.
+3. Use o atalho "Conversor de Processos" na Área de Trabalho ou no Menu Iniciar.
+
+COMO USAR
+1. Abra o "Conversor de Processos".
+2. Em "Pasta com os arquivos do processo", escolha a pasta de origem.
+3. Em "Salvar os arquivos convertidos em", escolha o destino.
+4. Clique em "Converter" e acompanhe a barra de progresso.
+5. Ao terminar, aparece um aviso com o resumo e a opção de abrir a pasta.
+
+O QUE É GERADO NA PASTA DE DESTINO (sem criar subpastas)
+Os nomes originais são mantidos, apenas com a extensão .md. Exemplo de um
+processo baixado do SEI:
+
+  Pasta de origem                      Pasta de destino
+  [1] Requerimento.pdf                 [1] Requerimento.md
+  [2] Documentos pessoais.zip
+        RG.pdf                         [2.1] Documentos pessoais - RG.md
+        Comprovante.jpg                [2.2] Documentos pessoais - Comprovante.md
+        [7] Certidão.pdf               [2.7] Documentos pessoais - Certidão.md
+  [3] Contrato.zip (um só arquivo)
+        Contrato assinado.pdf          [3] Contrato - Contrato assinado.md
+  anexos.zip (sem número)
+        Laudo.pdf                      anexos - [1] Laudo.md
+  Nota.docx (sem número, na raiz)      Nota.md
+                                       00 INDICE.md
+
+- Arquivos dentro de .zip ou subpasta levam o nome dele antes; os que não têm
+  número recebem a numeração na ordem em que estão no .zip.
+- Um .zip dentro de outro .zip ganha mais um nível: [2.4.1] ...
+- O .zip em si não é copiado (o conteúdo já está nos .md). Se estiver
+  corrompido ou com senha, é copiado sem abrir, com aviso no índice.
+- Apenas .zip é descompactado; .rar e .7z devem ser extraídos antes.
+- O texto lido de imagens aparece entre [Texto extraído de imagem] e
+  [Fim do texto da imagem], no ponto em que a imagem estava.
+- O índice informa em quais arquivos houve OCR e quantas imagens foram lidas.
+- Se você converter o mesmo processo de novo, os arquivos são atualizados.
+- Use uma pasta de destino para cada processo.
+
+DICAS
+- PDF com texto embaralhado: marque "Forçar OCR em todas as páginas".
+- Arquivos .doc/.rtf/.odt antigos usam o Microsoft Word (ou o LibreOffice) para abrir.
+- O OCR é a parte mais demorada: processos escaneados ou com muitas imagens
+  levam mais tempo (alguns segundos por página).
+- Se algum arquivo der erro, o original é copiado e o motivo aparece no índice.
+- Se o OCR falhar, o aviso aparece na tela, no índice e no próprio .md
+  ("FALHA NO OCR"), em vez de a página sair como "sem texto".
+
+DESINSTALAR
+Dê dois cliques em DESINSTALAR.bat. Seus arquivos convertidos não são apagados.
