@@ -1,6 +1,6 @@
 # Estatísticas — Conversor de Processos
 
-Atualizado em 2026-12-05 (coleta diária automática).
+Atualizado em 2026-12-06 (coleta diária automática).
 
 ## Downloads
 
@@ -15,8 +15,8 @@ Atualizado em 2026-12-05 (coleta diária automática).
 
 ## Visitas à página do repositório
 
-- Visitas nos últimos 30 dias: 102
-- Visitas desde o início da coleta: 102
+- Visitas nos últimos 30 dias: 104
+- Visitas desde o início da coleta: 104
 
 Origens das visitas (últimos 14 dias):
 
