@@ -1,22 +1,22 @@
 # Estatísticas — Conversor de Processos
 
-Atualizado em 2026-12-07 (coleta diária automática).
+Atualizado em 2026-12-08 (coleta diária automática).
 
 ## Downloads
 
-- **Total acumulado:** 4
+- **Total acumulado:** 6
 - Últimos 7 dias: —
 - Últimos 30 dias: —
 
 | Versão | Arquivo | Downloads |
 |---|---|---|
-| v1.4 | ConversorProcessos_v1.4.zip | 3 |
-| v1.4 | Conversor_de_Processos_Apresentacao.pdf | 1 |
+| v1.4 | ConversorProcessos_v1.4.zip | 4 |
+| v1.4 | Conversor_de_Processos_Apresentacao.pdf | 2 |
 
 ## Visitas à página do repositório
 
-- Visitas nos últimos 30 dias: 104
-- Visitas desde o início da coleta: 104
+- Visitas nos últimos 30 dias: 105
+- Visitas desde o início da coleta: 105
 
 Origens das visitas (últimos 14 dias):
 
