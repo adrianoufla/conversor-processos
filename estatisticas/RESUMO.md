@@ -1,11 +1,11 @@
 # Estatísticas — Conversor de Processos
 
-Atualizado em 2026-12-14 (coleta diária automática).
+Atualizado em 2026-12-15 (coleta diária automática).
 
 ## Downloads
 
 - **Total acumulado:** 7
-- Últimos 7 dias: 3
+- Últimos 7 dias: 1
 - Últimos 30 dias: —
 
 | Versão | Arquivo | Downloads |
