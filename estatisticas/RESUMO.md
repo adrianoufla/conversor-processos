@@ -1,11 +1,11 @@
 # Estatísticas — Conversor de Processos
 
-Atualizado em 2026-12-18 (coleta diária automática).
+Atualizado em 2026-12-19 (coleta diária automática).
 
 ## Downloads
 
 - **Total acumulado:** 8
-- Últimos 7 dias: 2
+- Últimos 7 dias: 1
 - Últimos 30 dias: —
 
 | Versão | Arquivo | Downloads |
@@ -15,13 +15,13 @@ Atualizado em 2026-12-18 (coleta diária automática).
 
 ## Visitas à página do repositório
 
-- Visitas nos últimos 30 dias: 138
-- Visitas desde o início da coleta: 138
+- Visitas nos últimos 30 dias: 141
+- Visitas desde o início da coleta: 141
 
 Origens das visitas (últimos 14 dias):
 
 | Origem | Visitas | Únicos |
 |---|---|---|
-| github.com | 8 | 1 |
+| github.com | 7 | 1 |
 
 Arquivos com o histórico completo: `downloads.csv`, `visitas.csv`, `origens.csv`.
