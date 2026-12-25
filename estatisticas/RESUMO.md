@@ -1,6 +1,6 @@
 # Estatísticas — Conversor de Processos
 
-Atualizado em 2026-12-24 (coleta diária automática).
+Atualizado em 2026-12-25 (coleta diária automática).
 
 ## Downloads
 
@@ -22,6 +22,6 @@ Origens das visitas (últimos 14 dias):
 
 | Origem | Visitas | Únicos |
 |---|---|---|
-| github.com | 7 | 1 |
+| github.com | 4 | 1 |
 
 Arquivos com o histórico completo: `downloads.csv`, `visitas.csv`, `origens.csv`.
