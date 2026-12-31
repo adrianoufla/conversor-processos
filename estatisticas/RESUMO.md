@@ -1,6 +1,6 @@
 # Estatísticas — Conversor de Processos
 
-Atualizado em 2026-12-30 (coleta diária automática).
+Atualizado em 2026-12-31 (coleta diária automática).
 
 ## Downloads
 
